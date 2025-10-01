@@ -1,0 +1,16 @@
+D:\f\2semestre ads\program bd\0110\banco\bin\Debug\net9.0-windows\banco.exe
+D:\f\2semestre ads\program bd\0110\banco\bin\Debug\net9.0-windows\banco.deps.json
+D:\f\2semestre ads\program bd\0110\banco\bin\Debug\net9.0-windows\banco.runtimeconfig.json
+D:\f\2semestre ads\program bd\0110\banco\bin\Debug\net9.0-windows\banco.dll
+D:\f\2semestre ads\program bd\0110\banco\bin\Debug\net9.0-windows\banco.pdb
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.Form1.resources
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.csproj.GenerateResource.cache
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.GeneratedMSBuildEditorConfig.editorconfig
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.AssemblyInfoInputs.cache
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.AssemblyInfo.cs
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.csproj.CoreCompileInputs.cache
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.dll
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\refint\banco.dll
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.pdb
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\banco.genruntimeconfig.cache
+D:\f\2semestre ads\program bd\0110\banco\obj\Debug\net9.0-windows\ref\banco.dll
